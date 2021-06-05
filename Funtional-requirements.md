@@ -14,5 +14,7 @@
 # Use case
 ![](https://github.com/fpmi-tp2021/labrabota10-gr1-10_andrey_rodion_yauheni/blob/master/doc/Diagrams/App%20functionality.png) 
 
-# [Scenario](https://github.com/fpmi-tp2021/labrabota10-gr1-10_andrey_rodion_yauheni/blob/master/doc/Diagrams/Scenario.txt)  
+## [Scenario](https://github.com/fpmi-tp2021/labrabota10-gr1-10_andrey_rodion_yauheni/blob/master/doc/Diagrams/Scenario.txt)  
 
+# File diagram  
+![](https://github.com/fpmi-tp2021/labrabota10-gr1-10_andrey_rodion_yauheni/blob/master/doc/Diagrams/file%20diagram.png)
